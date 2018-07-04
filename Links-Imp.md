@@ -1,0 +1,29 @@
+Welcome to the Flying wiki!
+
+
+Planes Hardware
+
+https://www.youtube.com/watch?v=xflY5uS-nnw
+
+InTake
+Compression
+Spark
+Exhaust
+
+https://www.youtube.com/watch?v=w_Bbs4K7L5U
+
+Pre Flight Test:
+
+https://www.youtube.com/watch?v=dqCqHlAn3b0
+https://www.youtube.com/watch?v=C-yqLXZtkjA
+
+
+Flight Panel:
+
+https://www.youtube.com/watch?v=B23aLyAqqRM
+
+
+Preflight inspection & startup:
+
+https://www.youtube.com/watch?v=iuUXX97tQGE
+
