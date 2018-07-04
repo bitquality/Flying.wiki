@@ -1,5 +1,6 @@
 Welcome to the Flying wiki!
 
+Go for 13 S: http://www.davidclarkcompany.com/aviation/fixed-wing-passive.php
 
 Planes Hardware
 
