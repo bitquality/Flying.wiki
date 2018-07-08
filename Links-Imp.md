@@ -24,6 +24,10 @@ Flight Panel:
 https://www.youtube.com/watch?v=B23aLyAqqRM
 
 
+BENDIX / KING COMs:
+
+https://www.youtube.com/watch?v=HtWAebf0JkQ
+
 Preflight inspection & startup:
 
 https://www.youtube.com/watch?v=iuUXX97tQGE
