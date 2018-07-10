@@ -32,3 +32,7 @@ Preflight inspection & startup:
 
 https://www.youtube.com/watch?v=iuUXX97tQGE
 
+**carbureted-vs-fuel-injected**:
+
+http://www.sweetaviation.com/carbureted-vs-fuel-injected/
+
