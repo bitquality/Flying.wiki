@@ -2,6 +2,10 @@ Welcome to the Flying wiki!
 
 Go for 13 S: http://www.davidclarkcompany.com/aviation/fixed-wing-passive.php
 
+**PDF complete:**
+
+https://www.navcanada.ca/EN/media/Publications/VFR%20Phraseology.pdf
+
 Planes Hardware
 
 https://www.youtube.com/watch?v=xflY5uS-nnw
