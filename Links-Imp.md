@@ -1,6 +1,7 @@
 Welcome to the Flying wiki!
 
 Go for 13 S: http://www.davidclarkcompany.com/aviation/fixed-wing-passive.php
+http://www.davidclarkcompany.com/product/?ItemNumber=40422G-01
 
 **PDF complete:**
 
