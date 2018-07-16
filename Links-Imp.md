@@ -3,9 +3,14 @@ Welcome to the Flying wiki!
 Go for 13 S: http://www.davidclarkcompany.com/aviation/fixed-wing-passive.php
 http://www.davidclarkcompany.com/product/?ItemNumber=40422G-01
 
+Circuits
+
+https://www.ivao.aero/training/documentation/books/PP_Flying_The_Circuit.pdf
+
+
 **PDF complete:**
 
-https://www.navcanada.ca/EN/media/Publications/VFR%20Phraseology.pdf
+https://www.navcanada.ca/EN/media/Publications/VFR%20Phraseology.pdf ***** *****
 
 http://www.dictionary.com/browse/affirmative
 
