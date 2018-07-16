@@ -7,6 +7,8 @@ http://www.davidclarkcompany.com/product/?ItemNumber=40422G-01
 
 https://www.navcanada.ca/EN/media/Publications/VFR%20Phraseology.pdf
 
+http://www.dictionary.com/browse/affirmative
+
 Planes Hardware
 
 https://www.youtube.com/watch?v=xflY5uS-nnw
