@@ -1,5 +1,9 @@
 Welcome to the Flying wiki!
 
+Links:
+
+http://krepelka.com/fsweb/lessons/student/studentlessons01.htm
+
 **Mixture**: 
 Mixture controls fuel .
 
