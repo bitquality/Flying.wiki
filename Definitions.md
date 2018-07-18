@@ -4,6 +4,8 @@ Links:
 
 http://krepelka.com/fsweb/lessons/student/studentlessons01.htm
 
+http://krepelka.com/fsweb/lessons/private/privatelessons03.htm
+
 **Mixture**: 
 Mixture controls fuel .
 
