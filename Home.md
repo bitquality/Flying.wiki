@@ -12,8 +12,8 @@ As in all carbureted engines, the power is controlled by a throttle plate. The w
 
 **Traffic Patterns:**
 
-1. Departure(Upwind) (going up against wind sock)
-2. CrossWind(going across wind sock)
-3. DownWind((going down wind sock))
+1. Departure(Upwind) (going up against wind sock direction)
+2. CrossWind(going across wind sock direction)
+3. DownWind(going down wind sock direction)
 4. Base
 5. Final
