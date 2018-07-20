@@ -1,5 +1,15 @@
 Welcome to the Flying wiki!
 
+**Transponder Modes:**
+
+They depend on AirSpace. After setting SQUAWK code to the frequency select one of below modes:
+
+ALT  before lifting off in controlled airspace .when you take off to report Altitude along with the position
+
+STBY after the airplane lands
+
+ON while taxiing
+
 Links:
 
 http://krepelka.com/fsweb/lessons/student/studentlessons01.htm
