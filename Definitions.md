@@ -10,6 +10,10 @@ STBY after the airplane lands
 
 ON while taxiing
 
+OFF turn off
+
+TST Test mode
+
 Links:
 
 http://krepelka.com/fsweb/lessons/student/studentlessons01.htm
