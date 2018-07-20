@@ -4,11 +4,11 @@ Welcome to the Flying wiki!
 
 They depend on AirSpace. After setting SQUAWK code to the frequency select one of below modes:
 
-ALT  before lifting off in controlled airspace .when you take off to report Altitude along with the position
+ALT (Mode C) before lifting off in controlled airspace .when you take off to report Altitude along with the position beacon
 
 STBY after the airplane lands
 
-ON while taxiing
+ON(Mode A) while taxiing
 
 OFF turn off
 
