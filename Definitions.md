@@ -1,5 +1,6 @@
 **Civil Aviation Sample Examination:**
 
+https://www.4tests.com/exam/private-pilot-exam/7/
 http://www.tc.gc.ca/eng/civilaviation/publications/tp13014-menu-5527.htm
 http://www.navcanada.ca/en/Pages/default.aspx
 
