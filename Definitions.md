@@ -37,3 +37,31 @@ As in all carbureted engines, the power is controlled by a throttle plate. The w
 3. DownWind(going down wind sock direction)
 4. Base
 5. Final
+
+**Understanding Aviation Language:**
+
+The language of aviation came about from a need for safety. To avoid pilots and controllers mishearing each other and potentially creating an accident, a language of aviation terms and phrases were compiled in the Pilot/Controller Glossary.
+
+The Aviation Alphabet and Numbers
+
+To help avoid confusion with similar sounding consonants and numbers, in March 1956 the International Civil Aviation Organization (ICAO) adopted a standard phonetic alphabet for aviation use:
+
+Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliet, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu.
+
+Pilots pronounce numbers similar to regular English, with a few exceptions:
+
+The number three (3) is pronounced “tree.”
+The number five (5) is pronounced “fife.”
+The number nine (9) is pronounced “niner.” 
+Common Words and Phrases
+
+Here are some words and phrases you might hear, and what they mean.
+
+Automatic Terminal Information Service (ATIS) — ATIS is recorded information on current weather and airport information, such as runways in use. Each ATIS recording has an alpha-numeric designator to distinguish it from the previous message. For example, “ATIS information Foxtrot is current.”
+
+Squawk — Squawk refers to an aircraft’s transponder code, which can be either a standard code (1200 for visual flight rules — VFR) or a discrete code assigned by Air Traffic Control. Squawk can be used as a noun (Say your assigned squawk), an adjective (Squawk code is 2345), or as a verb (Squawk 5423).
+
+Mayday — Mayday — meaning emergency — is a word that hopefully you won’t ever have to use. The word is derived from the French term "m’aider" meaning help me.
+
+
+
