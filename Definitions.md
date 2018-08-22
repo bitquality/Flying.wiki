@@ -65,5 +65,9 @@ Squawk — Squawk refers to an aircraft’s transponder code, which can be eithe
 
 Mayday — Mayday — meaning emergency — is a word that hopefully you won’t ever have to use. The word is derived from the French term "m’aider" meaning help me.
 
+Docs:
 
+http://ww1.jeppesen.com/documents/support/mobile/mobile-pro/FD-Pro-8.1-FAQ.pdf
+
+https://ww1.jeppesen.com/company/newsroom/articles.jsp?newsURL=news/newsroom/2016/Microsoft_NRL.jsp
 
