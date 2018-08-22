@@ -1,7 +1,7 @@
 **Civil Aviation Sample Examination:**
 
 http://www.tc.gc.ca/eng/civilaviation/publications/tp13014-menu-5527.htm
-
+http://www.navcanada.ca/en/Pages/default.aspx
 
 Welcome to the Flying wiki!
 
