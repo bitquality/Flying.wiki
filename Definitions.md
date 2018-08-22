@@ -1,3 +1,8 @@
+**Civil Aviation Sample Examination:**
+
+http://www.tc.gc.ca/eng/civilaviation/publications/tp13014-menu-5527.htm
+
+
 Welcome to the Flying wiki!
 
 **Transponder Modes:**
