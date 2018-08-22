@@ -42,17 +42,19 @@ As in all carbureted engines, the power is controlled by a throttle plate. The w
 
 The language of aviation came about from a need for safety. To avoid pilots and controllers mishearing each other and potentially creating an accident, a language of aviation terms and phrases were compiled in the Pilot/Controller Glossary.
 
-The Aviation Alphabet and Numbers
+**The Aviation Alphabet and Numbers**
 
-To help avoid confusion with similar sounding consonants and numbers, in March 1956 the International Civil Aviation Organization (ICAO) adopted a standard phonetic alphabet for aviation use:
+To help avoid confusion with similar sounding consonants and numbers, in March 1956 the International Civil Aviation Organization (ICAO) adopted a **standard phonetic alphabet for aviation **use:
 
 Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliet, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu.
 
-Pilots pronounce numbers similar to regular English, with a few exceptions:
+**Pilots pronounce numbers similar to regular English, with a few exceptions:**
 
 The number three (3) is pronounced “tree.”
 The number five (5) is pronounced “fife.”
 The number nine (9) is pronounced “niner.” 
+
+
 Common Words and Phrases
 
 Here are some words and phrases you might hear, and what they mean.
